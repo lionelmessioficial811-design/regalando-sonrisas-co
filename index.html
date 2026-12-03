@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regalando Sonrisas | Donaciones navideñas para niños de Colombia</title>
+<meta name="description" content="Regalando Sonrisas lleva regalos, mercados y esperanza a niños y comunidades vulnerables de Colombia. Dona hoy.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+<meta property="og:title" content="Regalando Sonrisas | Navidad para los niños de Colombia">
+<meta property="og:description" content="Regalos, mercados y esperanza para niños y comunidades vulnerables. Súmate.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
+  colors: { hueso:'#FAF9F6', bosque:'#143D30', marino:'#102A43', navidad:'#C83E3B', oro:'#D99B26', carbon:'#1F2937' }
+}}}
+</script>
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { background:#FAF9F6; color:#1F2937; }
+  .lift { transition: transform .25s ease, box-shadow .25s ease; }
+  .lift:hover { transform: translateY(-4px); box-shadow: 0 14px 30px -12px rgba(20,61,48,.25); }
+  .copy-btn.ok { background:#143D30 !important; color:#fff !important; }
+  details > summary { list-style:none; cursor:pointer; }
+  details > summary::-webkit-details-marker { display:none; }
+  details[open] .chev { transform: rotate(180deg); }
+  .chev { transition: transform .2s; }
+  .bar { transition: width 1.4s cubic-bezier(.2,.8,.2,1); }
+  @media (prefers-reduced-motion: reduce) { * { transition:none !important; scroll-behavior:auto !important; } }
+  @keyframes twinkle { 0%,100%{opacity:.35;transform:scale(.85)} 50%{opacity:1;transform:scale(1.1)} }
+  .twinkle { animation: twinkle 3.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { .twinkle { animation:none; } }
+</style>
+</head>
+<body class="font-sans antialiased">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 64 80"><path d="M32 14L45 34H38L51 54H13L26 34H19Z" fill="currentColor"/><rect x="28" y="54" width="8" height="10" rx="1" fill="#8A5A2B"/><path d="M32 0l2 5.5 5.5 2-5.5 2L32 15l-2-5.5-5.5-2 5.5-2z" fill="#D99B26"/></symbol>
+</svg>
+
+<!-- ============ 1. NAVEGACIÓN ============ -->
+<header class="fixed inset-x-0 top-0 z-50 bg-hueso/95 backdrop-blur border-b border-bosque/10">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#inicio" class="flex items-center gap-2 text-bosque font-extrabold text-lg tracking-tight">
+      <span class="w-9 h-9 rounded-full bg-navidad text-white grid place-items-center"><i data-lucide="gift" class="w-5 h-5"></i></span>
+      Regalando Sonrisas
+    </a>
+    <div class="hidden md:flex items-center gap-7 text-sm font-semibold">
+      <a href="#historia" class="hover:text-navidad">Nuestra Historia</a>
+      <a href="#ayudar" class="hover:text-navidad">Cómo Ayudar</a>
+      <a href="#transparencia" class="hover:text-navidad">Transparencia</a>
+      <a href="#donar" class="hover:text-navidad">Donar</a>
+      <a href="#donar" class="bg-navidad text-white px-5 py-2.5 rounded-full hover:bg-bosque transition-colors">Donar Ahora</a>
+    </div>
+    <button id="menuBtn" class="md:hidden p-2 text-bosque" aria-label="Abrir menú"><i data-lucide="menu" class="w-6 h-6"></i></button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-bosque/10 bg-hueso px-4 py-4 space-y-3 text-base font-semibold">
+    <a href="#historia" class="block">Nuestra Historia</a>
+    <a href="#ayudar" class="block">Cómo Ayudar</a>
+    <a href="#transparencia" class="block">Transparencia</a>
+    <a href="#donar" class="block">Donar</a>
+    <a href="#donar" class="block text-center bg-navidad text-white py-3 rounded-full">Donar Ahora</a>
+  </div>
+</header>
+
+<main>
+<!-- ============ 2. HERO ============ -->
+<section id="inicio" class="relative overflow-hidden pt-24 pb-14 md:pt-32 md:pb-20">
+  <svg class="absolute top-24 right-4 md:right-10 w-5 h-5 text-oro twinkle pointer-events-none" style="" aria-hidden="true"><use href="#i-star"/></svg>
+  <svg class="absolute top-44 left-3 w-3 h-3 text-oro twinkle pointer-events-none" style="animation-delay:1.2s" aria-hidden="true"><use href="#i-star"/></svg>
+  <svg class="absolute bottom-3 left-4 w-14 h-[4.5rem] text-bosque/15 hidden sm:block pointer-events-none" aria-hidden="true"><use href="#i-tree"/></svg>
+  <div class="relative z-10 max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="inline-flex items-center gap-2 text-sm font-bold text-oro bg-oro/10 px-3 py-1 rounded-full mb-5"><i data-lucide="sparkles" class="w-4 h-4"></i> Navidad 2026 · Colombia</p>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-[1.1] text-bosque">Esta Navidad, llevemos regalos, mercados y esperanza a los niños de Colombia</h1>
+      <p class="mt-5 text-lg text-carbon/80 max-w-xl leading-relaxed">Esto es solo el comienzo. Regalando Sonrisas nace como un proyecto de vida para transformar realidades, comunidad por comunidad, durante todo el año.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a href="#donar" class="text-center bg-navidad text-white font-bold px-7 py-4 rounded-full hover:bg-bosque transition-colors">Hacer mi donación</a>
+        <a href="#historia" class="text-center border-2 border-bosque text-bosque font-bold px-7 py-4 rounded-full hover:bg-bosque hover:text-white transition-colors">Conocer el proyecto</a>
+      </div>
+    </div>
+    <div class="relative">
+      <!-- EDITAR FOTO: reemplaza la URL de src por una foto real de tus entregas (ideal 1200x1000 px) -->
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=80"
+           alt="Niños sonriendo junto a voluntarios en una jornada solidaria"
+           class="w-full h-80 md:h-[460px] object-cover rounded-[2rem] bg-bosque/10"
+           onerror="this.style.background='linear-gradient(135deg,#143D30,#C83E3B)';this.removeAttribute('src')">
+      <div class="absolute -bottom-5 left-4 right-4 sm:left-auto sm:right-6 sm:w-72 bg-white rounded-2xl p-4 shadow-xl flex items-center gap-3">
+        <span class="w-11 h-11 rounded-full bg-oro/15 text-oro grid place-items-center shrink-0"><i data-lucide="heart-handshake" class="w-6 h-6"></i></span>
+        <p class="text-sm font-semibold leading-snug">Cada aporte se convierte en una entrega real, con evidencia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-12 px-4 text-center" aria-label="Versículo bíblico">
+  <figure class="max-w-2xl mx-auto">
+    <svg class="w-5 h-5 text-oro mx-auto twinkle" style="" aria-hidden="true"><use href="#i-star"/></svg>
+    <blockquote class="mt-4 text-xl md:text-2xl font-semibold text-bosque leading-snug">“A Jehová presta el que da al pobre, y el bien que ha hecho, se lo volverá a pagar.”</blockquote>
+    <figcaption class="mt-3 text-sm font-bold text-navidad">Proverbios 19:17</figcaption>
+  </figure>
+</section>
+
+<!-- ============ 3. PROYECTO DE VIDA ============ -->
+<section id="historia" class="relative overflow-hidden bg-bosque text-white py-16 md:py-24">
+  <svg class="absolute top-6 right-6 w-6 h-6 text-oro twinkle pointer-events-none" style="" aria-hidden="true"><use href="#i-star"/></svg>
+  <svg class="absolute bottom-8 left-5 w-4 h-4 text-oro twinkle pointer-events-none" style="animation-delay:1.5s" aria-hidden="true"><use href="#i-star"/></svg>
+  <svg class="absolute bottom-4 right-5 w-16 h-20 text-white/10 hidden sm:block pointer-events-none" aria-hidden="true"><use href="#i-tree"/></svg>
+  <div class="relative z-10 max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl md:text-4xl font-extrabold">Un proyecto de vida, no una actividad de un día</h2>
+    <div class="mt-6 space-y-5 text-lg leading-relaxed text-white/85">
+      <p>Regalando Sonrisas empezó con una idea sencilla: ningún niño debería pasar la Navidad sin un regalo ni una mesa con comida. Lo que hoy es una campaña navideña es la primera entrega de un compromiso mucho más grande.</p>
+      <p>Queremos seguir recorriendo comunidades de Colombia todo el año, llevando mercados, juguetes y bienestar a las familias que más lo necesitan, y sumando regiones cada vez que podamos.</p>
+      <p>Creemos que este proyecto nace con propósito y con gratitud a Dios, que nos da la oportunidad de servir y de dar con alegría.</p>
+    </div>
+    <div class="mt-10 grid sm:grid-cols-2 gap-5">
+      <div class="rounded-2xl bg-white/10 p-6"><h3 class="font-bold text-oro text-lg">Nuestra misión</h3><p class="mt-2 text-white/85">Llevar alegría, alimento y esperanza a niños y comunidades vulnerables, con respeto y total transparencia.</p></div>
+      <div class="rounded-2xl bg-white/10 p-6"><h3 class="font-bold text-oro text-lg">Nuestra visión</h3><p class="mt-2 text-white/85">Ser un movimiento solidario permanente y confiable que llegue a más regiones de Colombia cada año.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. CÓMO AYUDAR ============ -->
+<section id="ayudar" class="relative overflow-hidden py-16 md:py-24">
+  <svg class="absolute top-8 right-6 w-5 h-5 text-oro twinkle pointer-events-none" style="" aria-hidden="true"><use href="#i-star"/></svg>
+  <svg class="absolute top-20 right-14 w-3 h-3 text-oro/70 twinkle pointer-events-none" style="animation-delay:1s" aria-hidden="true"><use href="#i-star"/></svg>
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-bosque">¿Cómo puedes sumarte?</h2>
+    <p class="mt-3 text-lg text-carbon/75 max-w-2xl">Hay una forma de ayudar para cada persona. Elige la que mejor se acomode a ti.</p>
+    <div class="mt-10 grid md:grid-cols-3 gap-6 items-start">
+
+      <article class="lift bg-white rounded-3xl p-7 border border-bosque/10">
+        <span class="w-12 h-12 rounded-2xl bg-navidad/10 text-navidad grid place-items-center"><i data-lucide="wallet" class="w-6 h-6"></i></span>
+        <h3 class="mt-4 text-xl font-bold text-bosque">Aporte económico</h3>
+        <p class="mt-2 text-carbon/80 leading-relaxed">Con tu dinero compramos mercados completos y juguetes, y cubrimos el transporte para llegar a cada comunidad.</p>
+        <a href="#donar" class="mt-5 inline-block font-bold text-navidad hover:underline">Quiero aportar</a>
+      </article>
+
+      <article class="lift bg-white rounded-3xl p-7 border border-bosque/10">
+        <span class="w-12 h-12 rounded-2xl bg-oro/15 text-oro grid place-items-center"><i data-lucide="shopping-basket" class="w-6 h-6"></i></span>
+        <h3 class="mt-4 text-xl font-bold text-bosque">Donación de mercados</h3>
+        <p class="mt-2 text-carbon/80 leading-relaxed">Alimentos no perecederos que alcanzan para varios días en casa.</p>
+        <details class="mt-4 group">
+          <summary class="flex items-center justify-between font-bold text-bosque border-t border-bosque/10 pt-3">Ver alimentos sugeridos <i data-lucide="chevron-down" class="chev w-5 h-5"></i></summary>
+          <!-- EDITAR: ajusta la lista de alimentos según lo que necesiten recolectar -->
+          <ul class="mt-3 grid grid-cols-2 gap-x-3 gap-y-1.5 text-sm text-carbon/85">
+            <li>Arroz</li><li>Lentejas y fríjol</li><li>Aceite</li><li>Panela</li>
+            <li>Azúcar y sal</li><li>Pasta</li><li>Harina de maíz</li><li>Avena y chocolate</li>
+            <li>Atún y sardinas</li><li>Leche en polvo</li><li>Café</li><li>Cereal o galletas</li>
+          </ul>
+        </details>
+      </article>
+
+      <article class="lift bg-white rounded-3xl p-7 border border-bosque/10">
+        <span class="w-12 h-12 rounded-2xl bg-bosque/10 text-bosque grid place-items-center"><i data-lucide="gift" class="w-6 h-6"></i></span>
+        <h3 class="mt-4 text-xl font-bold text-bosque">Regalos y juguetes</h3>
+        <p class="mt-2 text-carbon/80 leading-relaxed">Para niños y niñas de todas las edades, desde bebés hasta adolescentes.</p>
+        <ul class="mt-4 space-y-2 text-sm text-carbon/85">
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-bosque shrink-0 mt-0.5"></i>Nuevos o en excelente estado</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-bosque shrink-0 mt-0.5"></i>Sin pilas ni baterías</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-bosque shrink-0 mt-0.5"></i>Nada bélico (armas o similares)</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-bosque shrink-0 mt-0.5"></i>Indica la edad sugerida en el empaque</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-12 px-4 text-center" aria-label="Versículo bíblico">
+  <figure class="max-w-2xl mx-auto">
+    <svg class="w-5 h-5 text-oro mx-auto twinkle" style="" aria-hidden="true"><use href="#i-star"/></svg>
+    <blockquote class="mt-4 text-xl md:text-2xl font-semibold text-bosque leading-snug">“En todo os he enseñado… que más bienaventurado es dar que recibir.”</blockquote>
+    <figcaption class="mt-3 text-sm font-bold text-navidad">Hechos 20:35</figcaption>
+  </figure>
+</section>
+
+<!-- ============ 5. TRANSPARENCIA ============ -->
+<section id="transparencia" class="relative overflow-hidden bg-marino text-white py-16 md:py-24">
+  <svg class="absolute top-8 right-6 w-6 h-6 text-oro twinkle pointer-events-none" style="" aria-hidden="true"><use href="#i-star"/></svg>
+  <svg class="absolute bottom-3 left-4 w-14 h-[4.5rem] text-white/10 hidden sm:block pointer-events-none" aria-hidden="true"><use href="#i-tree"/></svg>
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl md:text-4xl font-extrabold">Tu aporte, a la vista de todos</h2>
+    <p class="mt-3 text-lg text-white/80 max-w-2xl">Avanzamos hacia nuestras metas y te mostramos cada paso.</p>
+
+    <!-- EDITAR METAS: cambia data-actual y data-meta (números). Las barras se calculan solas. -->
+    <div class="mt-10 grid md:grid-cols-3 gap-5">
+      <div class="goal rounded-2xl bg-white/10 p-6" data-actual="0" data-meta="100">
+        <p class="font-bold text-oro">Meta de mercados</p>
+        <p class="mt-1 text-3xl font-extrabold"><span class="actual">0</span> <span class="text-base font-semibold text-white/70">de <span class="meta">100</span></span></p>
+        <div class="mt-4 h-3 rounded-full bg-white/15 overflow-hidden"><div class="bar h-full w-0 rounded-full bg-oro"></div></div>
+      </div>
+      <div class="goal rounded-2xl bg-white/10 p-6" data-actual="0" data-meta="150">
+        <p class="font-bold text-oro">Meta de regalos</p>
+        <p class="mt-1 text-3xl font-extrabold"><span class="actual">0</span> <span class="text-base font-semibold text-white/70">de <span class="meta">150</span></span></p>
+        <div class="mt-4 h-3 rounded-full bg-white/15 overflow-hidden"><div class="bar h-full w-0 rounded-full bg-oro"></div></div>
+      </div>
+      <div class="goal rounded-2xl bg-white/10 p-6" data-actual="0" data-meta="200">
+        <p class="font-bold text-oro">Niños a impactar</p>
+        <p class="mt-1 text-3xl font-extrabold"><span class="actual">0</span> <span class="text-base font-semibold text-white/70">de <span class="meta">200</span></span></p>
+        <div class="mt-4 h-3 rounded-full bg-white/15 overflow-hidden"><div class="bar h-full w-0 rounded-full bg-oro"></div></div>
+      </div>
+    </div>
+
+    <div class="mt-12 grid md:grid-cols-3 gap-8">
+      <div class="flex gap-4"><span class="w-11 h-11 rounded-full bg-white text-marino grid place-items-center shrink-0"><i data-lucide="video" class="w-5 h-5"></i></span>
+        <div><h3 class="font-bold text-lg">Foto y video de cada entrega</h3><p class="mt-1 text-white/80">Documentamos cada jornada para que veas a dónde llegó tu ayuda.</p></div></div>
+      <div class="flex gap-4"><span class="w-11 h-11 rounded-full bg-white text-marino grid place-items-center shrink-0"><i data-lucide="receipt" class="w-5 h-5"></i></span>
+        <div><h3 class="font-bold text-lg">Facturas de las compras</h3><p class="mt-1 text-white/80">Publicamos los soportes de lo que se compra con el dinero recibido.</p></div></div>
+      <div class="flex gap-4"><span class="w-11 h-11 rounded-full bg-white text-marino grid place-items-center shrink-0"><i data-lucide="message-circle" class="w-5 h-5"></i></span>
+        <div><h3 class="font-bold text-lg">Seguimiento por WhatsApp</h3><p class="mt-1 text-white/80">Compartimos avances y resultados con quienes nos acompañan.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. DONACIÓN FLEXIBLE ============ -->
+<section id="donar" class="relative overflow-hidden py-16 md:py-24">
+  <svg class="absolute top-8 right-6 w-5 h-5 text-oro twinkle pointer-events-none" style="" aria-hidden="true"><use href="#i-star"/></svg>
+  <svg class="absolute top-16 right-4 w-12 h-16 text-bosque/10 hidden md:block pointer-events-none" aria-hidden="true"><use href="#i-tree"/></svg>
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-bosque">Dona como te sea más fácil</h2>
+    <p class="mt-3 text-lg text-carbon/75 max-w-2xl">Transfiere desde tu banco o tu app, o entrega mercados y juguetes. Todo suma.</p>
+    <blockquote class="mt-6 max-w-2xl border-l-4 border-oro pl-4 text-bosque font-semibold">“Cada uno dé como propuso en su corazón: no con tristeza, ni por necesidad, porque Dios ama al dador alegre.”<footer class="mt-1 text-sm font-bold text-navidad">2 Corintios 9:7</footer></blockquote>
+
+    <!-- ---------- BLOQUE A: Transferencias y llaves ---------- -->
+    <h3 class="mt-12 text-xl font-bold text-bosque">Transferencia directa y llaves</h3>
+
+    <!-- Llave Universal / Bre-B (Nubank) -->
+    <div class="mt-4 rounded-3xl bg-bosque text-white p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6">
+      <div class="flex-1">
+        <p class="inline-flex items-center gap-2 text-sm font-bold text-oro"><i data-lucide="zap" class="w-4 h-4"></i> Desde cualquier banco, al instante</p>
+        <h4 class="mt-1 text-2xl font-extrabold">Llave Universal Bre-B</h4>
+        <p class="mt-3 text-2xl md:text-3xl font-extrabold tracking-wide break-all">@DUR319</p>
+        <p class="mt-1 text-white/75 text-sm">Titular: Duvan Rodriguez · Nubank</p>
+      </div>
+      <!-- OPCIONAL QR: <img src="qr-breb.png" alt="Código QR Bre-B" class="w-28 h-28 rounded-xl bg-white p-2"> -->
+      <button class="copy-btn bg-oro text-bosque font-bold px-6 py-3.5 rounded-full hover:bg-white transition-colors flex items-center justify-center gap-2"
+              data-copy="@DUR319" data-msg="¡Llave copiada!"><i data-lucide="copy" class="w-5 h-5"></i><span>Copiar llave</span></button>
+    </div>
+
+    <div class="mt-5 grid md:grid-cols-3 gap-5">
+      <!-- NEQUI -->
+      <div class="lift rounded-3xl bg-white border border-bosque/10 overflow-hidden">
+        <div class="px-5 py-3 font-extrabold" style="background:#200020;color:#fff">Nequi</div>
+        <div class="p-5 space-y-4">
+          <p class="text-sm text-carbon/70">Titular: <strong class="text-carbon">Camilo Carrillo</strong></p>
+          <div>
+            <p class="text-xs font-semibold text-carbon/60">Número de Nequi</p>
+            <p class="text-xl font-extrabold break-all">301 416 6054</p>
+            <button class="copy-btn mt-2 w-full rounded-full border-2 px-4 py-2 font-bold text-sm flex items-center justify-center gap-2 transition-colors" style="border-color:#DA0081;color:#DA0081" data-copy="3014166054" data-msg="¡Número copiado!"><i data-lucide="copy" class="w-4 h-4"></i><span>Copiar número</span></button>
+          </div>
+          <div>
+            <p class="text-xs font-semibold text-carbon/60">Llave Nequi</p>
+            <p class="text-xl font-extrabold break-all">1121302503</p>
+            <button class="copy-btn mt-2 w-full rounded-full border-2 px-4 py-2 font-bold text-sm flex items-center justify-center gap-2 transition-colors" style="border-color:#DA0081;color:#DA0081" data-copy="1121302503" data-msg="¡Llave copiada!"><i data-lucide="copy" class="w-4 h-4"></i><span>Copiar llave</span></button>
+          </div>
+          <!-- OPCIONAL QR: <img src="qr-nequi.png" alt="QR Nequi" class="w-24 h-24 mx-auto"> -->
+        </div>
+      </div>
+
+      <!-- BANCOLOMBIA -->
+      <div class="lift rounded-3xl bg-white border border-bosque/10 overflow-hidden">
+        <div class="px-5 py-3 font-extrabold" style="background:#FDDA24;color:#102A43">Bancolombia</div>
+        <div class="p-5 space-y-4">
+          <p class="text-sm text-carbon/70">Titular: <strong class="text-carbon">Leonar Alfonso Martinez Carrillo</strong></p>
+          <div>
+            <p class="text-xs font-semibold text-carbon/60">Cuenta de Ahorros</p>
+            <p class="text-xl font-extrabold break-all">022-228683-38</p>
+            <button class="copy-btn mt-2 w-full rounded-full border-2 px-4 py-2 font-bold text-sm flex items-center justify-center gap-2 transition-colors" style="border-color:#102A43;color:#102A43" data-copy="02222868338" data-msg="¡Cuenta copiada!"><i data-lucide="copy" class="w-4 h-4"></i><span>Copiar cuenta</span></button>
+          </div>
+          <div>
+            <p class="text-xs font-semibold text-carbon/60">Llave Bancolombia</p>
+            <p class="text-xl font-extrabold break-all">@3172584279</p>
+            <button class="copy-btn mt-2 w-full rounded-full border-2 px-4 py-2 font-bold text-sm flex items-center justify-center gap-2 transition-colors" style="border-color:#102A43;color:#102A43" data-copy="@3172584279" data-msg="¡Llave copiada!"><i data-lucide="copy" class="w-4 h-4"></i><span>Copiar llave</span></button>
+          </div>
+          <!-- OPCIONAL QR: <img src="qr-bancolombia.png" alt="QR Bancolombia" class="w-24 h-24 mx-auto"> -->
+        </div>
+      </div>
+
+      <!-- DAVIPLATA (solo por llave) -->
+      <div class="lift rounded-3xl bg-white border border-bosque/10 overflow-hidden">
+        <div class="px-5 py-3 font-extrabold" style="background:#ED1C27;color:#fff">Daviplata</div>
+        <div class="p-5 space-y-4">
+          <p class="text-sm text-carbon/70">Titular: <strong class="text-carbon">Duvan Rodriguez</strong></p>
+          <div>
+            <p class="text-xs font-semibold text-carbon/60">Llave Daviplata</p>
+            <p class="text-xl font-extrabold break-all">@PLATA3135832401</p>
+            <button class="copy-btn mt-2 w-full rounded-full border-2 px-4 py-2 font-bold text-sm flex items-center justify-center gap-2 transition-colors" style="border-color:#ED1C27;color:#ED1C27" data-copy="@PLATA3135832401" data-msg="¡Llave copiada!"><i data-lucide="copy" class="w-4 h-4"></i><span>Copiar llave</span></button>
+          </div>
+          <!-- OPCIONAL QR: <img src="qr-daviplata.png" alt="QR Daviplata" class="w-24 h-24 mx-auto"> -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------- BLOQUE C: Especie / voluntariado ---------- -->
+    <h3 class="mt-14 text-xl font-bold text-bosque">Donación en especie o voluntariado</h3>
+    <form id="waForm" class="mt-4 rounded-3xl bg-white border border-bosque/10 p-6 md:p-8 grid gap-4 md:grid-cols-2">
+      <label class="block"><span class="text-sm font-semibold">Tu nombre</span>
+        <input id="fNombre" required class="mt-1 w-full rounded-xl border border-bosque/20 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-oro" placeholder="Ej. María Pérez"></label>
+      <label class="block"><span class="text-sm font-semibold">Ciudad o barrio</span>
+        <input id="fCiudad" class="mt-1 w-full rounded-xl border border-bosque/20 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-oro" placeholder="Ej. Riohacha"></label>
+      <label class="block md:col-span-2"><span class="text-sm font-semibold">¿Cómo quieres ayudar?</span>
+        <select id="fTipo" class="mt-1 w-full rounded-xl border border-bosque/20 px-4 py-3 bg-white focus:outline-none focus:ring-2 focus:ring-oro">
+          <option>Enviar comprobante de una donación</option>
+          <option>Donar mercados (coordinar recogida)</option>
+          <option>Donar juguetes o regalos (coordinar recogida)</option>
+          <option>Ser voluntario o voluntaria</option>
+        </select></label>
+      <label class="block md:col-span-2"><span class="text-sm font-semibold">Mensaje (opcional)</span>
+        <textarea id="fMsg" rows="3" class="mt-1 w-full rounded-xl border border-bosque/20 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-oro" placeholder="Cuéntanos qué quieres donar o cuándo puedes ayudar"></textarea></label>
+      <button type="submit" class="md:col-span-2 inline-flex items-center justify-center gap-2 font-bold text-white px-7 py-4 rounded-full hover:opacity-90 transition-opacity" style="background:#25D366">
+        <i data-lucide="message-circle" class="w-5 h-5"></i> Enviar por WhatsApp
+      </button>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ 7. FOOTER ============ -->
+<footer class="relative overflow-hidden bg-bosque text-white py-14">
+  <svg class="absolute top-6 left-6 w-4 h-4 text-oro twinkle pointer-events-none" style="" aria-hidden="true"><use href="#i-star"/></svg>
+  <svg class="absolute top-10 right-8 w-6 h-6 text-oro twinkle pointer-events-none" style="animation-delay:1.3s" aria-hidden="true"><use href="#i-star"/></svg>
+  <svg class="absolute bottom-3 right-5 w-12 h-16 text-white/10 hidden sm:block pointer-events-none" aria-hidden="true"><use href="#i-tree"/></svg>
+  <div class="relative z-10 max-w-6xl mx-auto px-4 text-center">
+    <span class="w-12 h-12 rounded-full bg-navidad grid place-items-center mx-auto"><i data-lucide="heart" class="w-6 h-6"></i></span>
+    <p class="mt-4 text-2xl md:text-3xl font-extrabold">Gracias por ayudarnos a regalar sonrisas</p>
+    <a id="waFooter" href="#" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-2 bg-white/10 hover:bg-oro hover:text-bosque transition-colors px-5 py-3 rounded-full font-bold"><i data-lucide="message-circle" class="w-5 h-5"></i> WhatsApp: +57 301 416 6054</a>
+    <p class="mt-8 text-sm text-white/65">Regalando Sonrisas · Proyecto social en Colombia · © 2026</p>
+  </div>
+</footer>
+
+<!-- Aviso de copiado -->
+<div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-24 opacity-0 transition-all duration-300 bg-bosque text-white font-bold px-5 py-3 rounded-full shadow-xl z-[60] flex items-center gap-2" role="status" aria-live="polite">
+  <i data-lucide="check-circle-2" class="w-5 h-5 text-oro"></i><span id="toastText"></span>
+</div>
+
+<script>
+/* ================== CONFIGURACIÓN ================== */
+const CONFIG = {
+  whatsapp: "573014166054" // Número con código de país, sin + ni espacios
+};
+/* =================================================== */
+/* =============================================================== */
+
+lucide.createIcons();
+
+// Menú móvil
+const mobileMenu = document.getElementById('mobileMenu');
+document.getElementById('menuBtn').addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+// Botones "Copiar"
+const toast = document.getElementById('toast'), toastText = document.getElementById('toastText');
+let toastTimer;
+function showToast(msg) {
+  toastText.textContent = msg;
+  toast.classList.remove('translate-y-24', 'opacity-0');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.add('translate-y-24', 'opacity-0'), 2200);
+}
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); }
+  catch (e) { // Respaldo para navegadores sin permiso de portapapeles
+    const t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove();
+  }
+}
+// Efecto navideño al copiar: lluvia breve de destellos y copos
+function festive(btn) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const r = btn.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+  const glyphs = ['✦', '❄', '★', '✧'], colors = ['#D99B26', '#C83E3B', '#E8C26B', '#FFFFFF'];
+  for (let i = 0; i < 16; i++) {
+    const p = document.createElement('span');
+    p.textContent = glyphs[i % glyphs.length];
+    p.setAttribute('aria-hidden', 'true');
+    p.style.cssText = `position:fixed;left:${cx}px;top:${cy}px;z-index:70;pointer-events:none;font-size:${12 + Math.random() * 12}px;color:${colors[i % colors.length]};text-shadow:0 0 3px rgba(0,0,0,.35)`;
+    document.body.appendChild(p);
+    const a = Math.random() * Math.PI * 2, d = 40 + Math.random() * 60;
+    const dx = Math.cos(a) * d, dy = Math.sin(a) * d - 20;
+    p.animate([
+      { transform: 'translate(-50%,-50%) scale(.4) rotate(0deg)', opacity: 1 },
+      { transform: `translate(calc(-50% + ${dx}px),calc(-50% + ${dy}px)) scale(1) rotate(${Math.random() * 180}deg)`, opacity: 1, offset: .5 },
+      { transform: `translate(calc(-50% + ${dx * 1.2}px),calc(-50% + ${dy + 70}px)) scale(.7) rotate(${Math.random() * 360}deg)`, opacity: 0 }
+    ], { duration: 1100 + Math.random() * 500, easing: 'ease-out' }).onfinish = () => p.remove();
+  }
+}
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    await copyText(btn.dataset.copy);
+    showToast(btn.dataset.msg || '¡Copiado!');
+    festive(btn);
+    const label = btn.querySelector('span'), old = label.textContent;
+    label.textContent = '¡Copiado!'; btn.classList.add('ok');
+    setTimeout(() => { label.textContent = old; btn.classList.remove('ok'); }, 1800);
+  });
+});
+
+// Metas de transparencia (barras animadas al aparecer)
+const io = new IntersectionObserver(entries => entries.forEach(e => {
+  if (!e.isIntersecting) return;
+  const g = e.target, a = +g.dataset.actual, m = +g.dataset.meta;
+  g.querySelector('.bar').style.width = Math.min(100, (a / m) * 100) + '%';
+  g.querySelector('.actual').textContent = a; g.querySelector('.meta').textContent = m;
+  io.unobserve(g);
+}), { threshold: .4 });
+document.querySelectorAll('.goal').forEach(g => io.observe(g));
+
+// WhatsApp: formulario y enlaces
+const wa = text => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`;
+document.getElementById('waFooter').href = wa('Hola, quiero saber más sobre Regalando Sonrisas.');
+document.getElementById('waForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const n = document.getElementById('fNombre').value.trim(), c = document.getElementById('fCiudad').value.trim();
+  const t = document.getElementById('fTipo').value, m = document.getElementById('fMsg').value.trim();
+  const text = `Hola, soy ${n}${c ? ' de ' + c : ''}. Quiero: ${t}.${m ? '\n' + m : ''}`;
+  window.open(wa(text), '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
